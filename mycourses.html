@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Courses</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="mycourses.html">My Courses</a>
+            <a href="contact.html">Contact</a>
+
+            <a href="register.html" id="registerLink">Register</a>
+            <a href="login.html" id="loginLink">Login</a>
+
+            <span id="userName" style="display:none; color:white; margin-left:10px;"></span>
+
+            <button id="logoutBtn" style="display:none;">Logout</button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- DASHBOARD HERO -->
+
+    <section class="dashboard-hero">
+
+        <div class="dashboard-hero-content">
+
+            <h1>My Learning Dashboard</h1>
+            <p>Track your enrolled courses and continue learning.</p>
+
+        </div>
+
+    </section>
+
+
+    <section class="dashboard">
+
+        <div class="course-header">
+
+            <h2>Your Enrolled Courses</h2>
+            <p>Manage and continue learning your selected courses.</p>
+            <h3 id="courseCount"></h3>
+
+        </div>
+
+
+        <div id="courseList" class="mycourse-grid"></div>
+
+
+        <div id="emptyMessage" class="empty-state">
+
+            <img src="./images/empty-box.png">
+
+            <h3>No Courses Selected</h3>
+
+            <p>Browse courses and start learning today.</p>
+
+            <a href="courses.html" class="browse-btn">Browse Courses</a>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>EduCourse</h3>
+                <p>Online learning platform for students worldwide.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <p><a href="courses.html">Courses</a></p>
+                <p><a href="contact.html">Contact</a></p>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p>Email: support@educourse.com</p>
+                <p>Phone: +44 22 5423 4366</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 EduCourse Platform
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

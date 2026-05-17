@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Courses</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="mycourses.html">My Courses</a>
+            <a href="contact.html">Contact</a>
+
+            <a href="register.html" id="registerLink">Register</a>
+            <a href="login.html" id="loginLink">Login</a>
+
+            <span id="userName" style="display:none; color:white; margin-left:10px;"></span>
+
+            <button id="logoutBtn" style="display:none;">Logout</button>
+
+        </nav>
+
+        <h1>Available Courses</h1>
+
+    </header>
+
+
+    <section class="courses-section">
+
+        <div class="courses-grid">
+
+            <div class="course-card">
+
+                <img src="./images/web_Development.jfif" alt="Web Development">
+
+                <h3>Web Development</h3>
+
+                <p>Learn HTML, CSS, JavaScript and build modern websites.</p>
+
+                <label class="course-select">
+                    <input type="checkbox" value="Web Development">
+                    Select Course
+                </label>
+
+            </div>
+
+
+            <div class="course-card">
+
+                <img src="./images/Data_Science.jfif" alt="Data Science">
+
+                <h3>Data Science</h3>
+
+                <p>Analyze data using Python, Pandas and visualization tools.</p>
+
+                <label class="course-select">
+                    <input type="checkbox" value="Data Science">
+                    Select Course
+                </label>
+
+            </div>
+
+
+            <div class="course-card">
+
+                <img src="./images/Cyber_Security.jfif" alt="Cyber Security">
+
+                <h3>Cyber Security</h3>
+
+                <p>Protect networks and systems from cyber threats.</p>
+
+                <label class="course-select">
+                    <input type="checkbox" value="Cyber Security">
+                    Select Course
+                </label>
+
+            </div>
+
+
+            <div class="course-card">
+
+                <img src="./images/AI.jfif" alt="AI">
+
+                <h3>Artificial Intelligence</h3>
+
+                <p>Explore machine learning and AI technologies.</p>
+
+                <label class="course-select">
+                    <input type="checkbox" value="Artificial Intelligence">
+                    Select Course
+                </label>
+
+            </div>
+
+        </div>
+
+
+        <div class="course-action">
+
+            <button id="addCourses">Add Selected Courses</button>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>EduCourse</h3>
+                <p>Online learning platform for students worldwide.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <p><a href="courses.html">Courses</a></p>
+                <p><a href="contact.html">Contact</a></p>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p>Email: support@educourse.com</p>
+                <p>Phone: +44 22 5423 4366</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 EduCourse Platform
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

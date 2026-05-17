@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="mycourses.html">My Courses</a>
+            <a href="contact.html">Contact</a>
+
+            <a href="register.html" id="registerLink">Register</a>
+            <a href="login.html" id="loginLink">Login</a>
+
+            <span id="userName" style="display:none; color:white; margin-left:10px;"></span>
+
+            <button id="logoutBtn" style="display:none;">Logout</button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="login-hero">
+
+        <div class="hero-overlay">
+
+            <h1>Welcome Back</h1>
+            <p>Login to continue your learning journey.</p>
+
+        </div>
+
+    </section>
+
+
+    <section class="login-section">
+
+        <div class="login-grid">
+
+
+            <!-- IMAGE -->
+
+            <div class="login-image">
+
+                <img src="./images/loginSide.jfif">
+
+            </div>
+
+
+            <!-- LOGIN FORM -->
+
+            <div class="login-form">
+
+                <h2>Login to Account</h2>
+
+                <form id="loginForm">
+
+                    <label>Email</label>
+                    <input type="email" id="loginEmail" placeholder="Enter your email">
+
+                    <label>Password</label>
+                    <input type="password" id="loginPassword" placeholder="Enter your password">
+
+                    <button type="submit">Login</button>
+
+                    <p class="error" id="loginError"></p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>EduCourse</h3>
+                <p>Online learning platform for students worldwide.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <p><a href="courses.html">Courses</a></p>
+                <p><a href="contact.html">Contact</a></p>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p>Email: support@educourse.com</p>
+                <p>Phone: +44 22 5423 4366</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 EduCourse Platform
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
